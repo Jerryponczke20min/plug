@@ -1,0 +1,11 @@
+name: Hologramy
+version: 1.0.0
+main: pl.hologramy.Hologramy
+api-version: '1.21'
+commands:
+  stworz:
+    description: Hologramy z edytorem w GUI
+    aliases: [stwórz]
+permissions:
+  hologramy.admin:
+    default: op
